@@ -1,4 +1,4 @@
-import nos
+import os
 import uuid
 import shutil
 import cv2
