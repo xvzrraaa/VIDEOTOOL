@@ -10,7 +10,7 @@
   --success: #10b981;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+*{ box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
 body { background-color: var(--bg-main); color: var(--text-primary); min-height: 100vh; padding: 24px; }
 .app-container { max-width: 1220px; margin: 0 auto; }
 
