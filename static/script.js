@@ -14,7 +14,6 @@ function renderView(viewName) {
 function navigateTo(viewName, pushToHistory = true) {
   const targetView = views.includes(viewName) ? viewName : "home";
   renderView(targetView);
-
   if (pushToHistory) {
     const newUrl = targetView === "home" ? window.location.pathname : `#${targetView}`;
     if (window.location.hash !== newUrl) {
